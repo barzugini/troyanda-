@@ -863,6 +863,34 @@ p {
     padding: 170px var(--mobile-gutter) 44px;
   }
 
+  h1 {
+    max-width: 9ch;
+    font-size: clamp(46px, 14vw, 62px);
+    line-height: 0.98;
+  }
+
+  .hero-text {
+    max-width: 31ch;
+    font-size: 17px;
+    line-height: 1.62;
+  }
+
+  .hero-actions {
+    gap: 10px;
+    margin-top: 26px;
+  }
+
+  .hero-card {
+    width: 100%;
+    margin-top: 28px;
+    padding: 16px;
+  }
+
+  .hero-card strong {
+    font-size: 18px;
+    line-height: 1.35;
+  }
+
   .hero-actions .button,
   .contact-panel .button {
     width: 100%;
