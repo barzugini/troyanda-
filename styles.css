@@ -499,12 +499,18 @@ p {
 }
 
 .location-section {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1.1fr);
   gap: 48px;
   align-items: center;
-  padding: 96px max(28px, calc((100vw - 1120px) / 2));
+  padding: 96px 0;
   background: #fff;
+}
+
+.location-copy {
+  min-width: 0;
 }
 
 .location-copy p {
@@ -809,7 +815,7 @@ p {
   .split-section,
   .sea-section,
   .location-section {
-    padding: 70px 16px;
+    padding: 70px 0;
   }
 
   .location-actions .button {
