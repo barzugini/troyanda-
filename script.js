@@ -90,6 +90,20 @@ document.addEventListener("keydown", (event) => {
 
 if (!prefersReducedMotion) {
   const revealItems = document.querySelectorAll(".reveal");
+  function revealPassedItems() {
+    const triggerPoint = window.innerHeight * 0.9;
+
+    revealItems.forEach((item) => {
+      if (item.classList.contains("is-visible")) {
+        return;
+      }
+
+      if (item.getBoundingClientRect().top < triggerPoint) {
+        item.classList.add("is-visible");
+      }
+    });
+  }
+
   const revealObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
@@ -106,6 +120,7 @@ if (!prefersReducedMotion) {
   );
 
   revealItems.forEach((item) => revealObserver.observe(item));
+  revealPassedItems();
 
   const parallaxItems = document.querySelectorAll(".parallax-media");
   let ticking = false;
@@ -138,7 +153,9 @@ if (!prefersReducedMotion) {
 
   updateParallax();
   window.addEventListener("scroll", requestParallax, { passive: true });
+  window.addEventListener("scroll", revealPassedItems, { passive: true });
   window.addEventListener("resize", requestParallax);
+  window.addEventListener("resize", revealPassedItems);
 }
 
 const hero = document.querySelector(".hero");
