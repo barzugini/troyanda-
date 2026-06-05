@@ -121,6 +121,8 @@ if (!prefersReducedMotion) {
 
   revealItems.forEach((item) => revealObserver.observe(item));
   revealPassedItems();
+  const revealWatchdog = window.setInterval(revealPassedItems, 220);
+  window.setTimeout(() => window.clearInterval(revealWatchdog), 12000);
 
   const parallaxItems = document.querySelectorAll(".parallax-media");
   let ticking = false;
