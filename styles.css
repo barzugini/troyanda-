@@ -9,6 +9,7 @@
   --sea: #176f86;
   --line: rgba(24, 32, 28, 0.12);
   --shadow: 0 22px 70px rgba(24, 32, 28, 0.18);
+  --mobile-gutter: 22px;
 }
 
 * {
@@ -859,7 +860,7 @@ p {
 
   .hero {
     min-height: 94vh;
-    padding: 170px 16px 36px;
+    padding: 170px var(--mobile-gutter) 44px;
   }
 
   .hero-actions .button,
@@ -879,8 +880,12 @@ p {
 
   .section,
   .contacts-section {
-    width: calc(100% - 32px);
+    width: calc(100% - (var(--mobile-gutter) * 2));
     padding: 70px 0;
+  }
+
+  .location-section {
+    width: calc(100% - (var(--mobile-gutter) * 2));
   }
 
   .section-heading.compact {
@@ -893,7 +898,10 @@ p {
   }
 
   .split-section,
-  .sea-section,
+  .sea-section {
+    padding: 70px var(--mobile-gutter);
+  }
+
   .location-section {
     padding: 70px 0;
   }
@@ -928,7 +936,7 @@ p {
 
   .footer {
     flex-direction: column;
-    padding: 24px 16px;
+    padding: 24px var(--mobile-gutter);
   }
 
   .lightbox {
