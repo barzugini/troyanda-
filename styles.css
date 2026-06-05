@@ -220,6 +220,17 @@ p {
   background: rgba(255, 255, 255, 0.12);
 }
 
+.button-outline {
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: #fff;
+}
+
+.button-outline:hover {
+  border-color: rgba(176, 24, 77, 0.28);
+  color: var(--rose-dark);
+}
+
 .hero-card {
   position: absolute;
   right: max(28px, calc((100vw - 1120px) / 2));
@@ -448,6 +459,45 @@ p {
   width: fit-content;
 }
 
+.contact-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.contact-actions .button {
+  width: 100%;
+}
+
+.contact-note {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.contact-note span {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.contact-note strong {
+  font-size: 20px;
+}
+
+.map-link {
+  color: var(--sea);
+  font-weight: 800;
+}
+
+.map-link:hover {
+  color: var(--rose-dark);
+}
+
 .footer {
   display: flex;
   justify-content: space-between;
@@ -588,6 +638,16 @@ p {
   .hero-actions .button,
   .contact-panel .button {
     width: 100%;
+  }
+
+  .contact-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-note {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
   }
 
   .section,
