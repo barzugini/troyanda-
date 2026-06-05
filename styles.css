@@ -115,6 +115,7 @@ a {
 
 .hero-image {
   object-fit: cover;
+  will-change: transform;
 }
 
 .hero-shade {
@@ -202,6 +203,35 @@ p {
 
 .button:hover {
   transform: translateY(-2px);
+}
+
+.parallax-media {
+  will-change: transform;
+}
+
+.motion-ready .reveal {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition:
+    opacity 700ms ease,
+    transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.motion-ready .reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.motion-ready .reveal-delay-1 {
+  transition-delay: 90ms;
+}
+
+.motion-ready .reveal-delay-2 {
+  transition-delay: 170ms;
+}
+
+.motion-ready .reveal-delay-3 {
+  transition-delay: 250ms;
 }
 
 .button-primary {
@@ -711,6 +741,56 @@ p {
   right: 22px;
 }
 
+.floating-booking {
+  position: fixed;
+  left: 50%;
+  bottom: 22px;
+  z-index: 30;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid rgba(24, 32, 28, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 253, 248, 0.92);
+  box-shadow: 0 18px 55px rgba(24, 32, 28, 0.2);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate3d(-50%, 24px, 0);
+  transition:
+    opacity 260ms ease,
+    transform 260ms ease;
+  backdrop-filter: blur(16px);
+}
+
+.cta-visible .floating-booking {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate3d(-50%, 0, 0);
+}
+
+.floating-booking a {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.floating-call {
+  color: #fff;
+  background: var(--rose);
+}
+
+.floating-whatsapp {
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: #fff;
+}
+
 @media (max-width: 900px) {
   .site-header {
     position: absolute;
@@ -859,5 +939,45 @@ p {
     top: auto;
     bottom: 22px;
     transform: none;
+  }
+
+  .floating-booking {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    justify-content: stretch;
+    transform: translate3d(0, 24px, 0);
+  }
+
+  .cta-visible .floating-booking {
+    transform: translate3d(0, 0, 0);
+  }
+
+  .floating-booking a {
+    flex: 1;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 1ms !important;
+  }
+
+  .motion-ready .reveal,
+  .motion-ready .reveal.is-visible,
+  .parallax-media {
+    opacity: 1;
+    transform: none !important;
   }
 }

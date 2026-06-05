@@ -8,7 +8,7 @@
       name="description"
       content="Пансионат «Троянда» в селе Мелекино, улица Набережная, дом 61. Небольшой отдых у моря с зеленой территорией и уютным двором."
     />
-    <link rel="stylesheet" href="styles.css?v=20260605-2" />
+    <link rel="stylesheet" href="styles.css?v=20260605-3" />
   </head>
   <body>
     <header class="site-header">
@@ -26,12 +26,13 @@
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <img
-          class="hero-image"
+          class="hero-image parallax-media"
+          data-parallax-speed="0.16"
           src="photos/photo_2026-06-05_13-23-40 (2).jpg"
           alt="Территория пансионата Троянда с цветами и зелеными арками"
         />
         <div class="hero-shade"></div>
-        <div class="hero-content">
+        <div class="hero-content reveal">
           <p class="eyebrow">Мелекино, Набережная, 61</p>
           <h1 id="hero-title">Пансионат «Троянда»</h1>
           <p class="hero-text">
@@ -43,19 +44,19 @@
             <a class="button button-secondary" href="#gallery">Посмотреть фото</a>
           </div>
         </div>
-        <div class="hero-card" aria-label="Краткая информация">
+        <div class="hero-card reveal" aria-label="Краткая информация">
           <span>Село Мелекино</span>
           <strong>Улица Набережная, дом 61</strong>
         </div>
       </section>
 
-      <section id="about" class="section intro-section">
+      <section id="about" class="section intro-section reveal">
         <div class="section-heading">
           <p class="eyebrow">Тихий отдых рядом с морем</p>
           <h2>Место, где двор цветет, а до берега ведет прямая дорожка</h2>
         </div>
         <div class="intro-grid">
-          <article>
+          <article class="reveal reveal-delay-1">
             <span class="feature-number">01</span>
             <h3>Зеленая территория</h3>
             <p>
@@ -63,7 +64,7 @@
               провести время после пляжа.
             </p>
           </article>
-          <article>
+          <article class="reveal reveal-delay-2">
             <span class="feature-number">02</span>
             <h3>Уютный формат</h3>
             <p>
@@ -71,7 +72,7 @@
               удобно для семей и спокойного отдыха.
             </p>
           </article>
-          <article>
+          <article class="reveal reveal-delay-3">
             <span class="feature-number">03</span>
             <h3>Море рядом</h3>
             <p>
@@ -82,14 +83,16 @@
         </div>
       </section>
 
-      <section class="split-section">
+      <section class="split-section reveal">
         <div class="split-image">
           <img
+            class="parallax-media"
+            data-parallax-speed="0.08"
             src="photos/photo_2026-06-05_13-23-38.jpg"
             alt="Корпус пансионата Троянда с балконами и розами"
           />
         </div>
-        <div class="split-copy">
+        <div class="split-copy reveal reveal-delay-1">
           <p class="eyebrow">Пансионат</p>
           <h2>Светлый корпус, балконы и ухоженный двор</h2>
           <p>
@@ -105,36 +108,36 @@
       </section>
 
       <section id="gallery" class="section gallery-section">
-        <div class="section-heading compact">
+        <div class="section-heading compact reveal">
           <p class="eyebrow">Фотографии</p>
           <h2>Посмотрите территорию и море</h2>
         </div>
         <div class="gallery" aria-label="Галерея пансионата">
-          <button class="gallery-item wide" type="button" data-gallery-index="0">
+          <button class="gallery-item wide reveal reveal-delay-1" type="button" data-gallery-index="0">
             <img
               src="photos/photo_2026-06-05_13-23-40 (2).jpg"
               alt="Арочные зеленые беседки и розы на территории"
             />
           </button>
-          <button class="gallery-item" type="button" data-gallery-index="1">
+          <button class="gallery-item reveal reveal-delay-2" type="button" data-gallery-index="1">
             <img
               src="photos/photo_2026-06-05_13-23-38.jpg"
               alt="Корпус пансионата с балконами"
             />
           </button>
-          <button class="gallery-item" type="button" data-gallery-index="2">
+          <button class="gallery-item reveal reveal-delay-3" type="button" data-gallery-index="2">
             <img
               src="photos/photo_2026-06-05_13-23-40.jpg"
               alt="Зеленый двор с дорожками и декоративным водоемом"
             />
           </button>
-          <button class="gallery-item tall" type="button" data-gallery-index="3">
+          <button class="gallery-item tall reveal reveal-delay-2" type="button" data-gallery-index="3">
             <img
               src="photos/photo_2026-06-05_13-23-41 (2).jpg"
               alt="Дорожка от пансионата в сторону моря"
             />
           </button>
-          <button class="gallery-item tall" type="button" data-gallery-index="4">
+          <button class="gallery-item tall reveal reveal-delay-3" type="button" data-gallery-index="4">
             <img
               src="photos/photo_2026-06-05_13-23-41.jpg"
               alt="Море и песчаный берег на закате"
@@ -143,12 +146,14 @@
         </div>
       </section>
 
-      <section class="sea-section" aria-labelledby="sea-title">
+      <section class="sea-section reveal" aria-labelledby="sea-title">
         <img
+          class="parallax-media"
+          data-parallax-speed="0.1"
           src="photos/photo_2026-06-05_13-23-41.jpg"
           alt="Волны у берега в Мелекино"
         />
-        <div>
+        <div class="reveal reveal-delay-1">
           <p class="eyebrow">Берег</p>
           <h2 id="sea-title">Отдых у воды без лишнего шума</h2>
           <p>
@@ -158,13 +163,13 @@
         </div>
       </section>
 
-      <section id="contacts" class="contacts-section">
+      <section id="contacts" class="contacts-section reveal">
         <div>
           <p class="eyebrow">Контакты</p>
           <h2>Пансионат «Троянда»</h2>
           <p class="address">село Мелекино, улица Набережная, дом 61</p>
         </div>
-        <div class="contact-panel">
+        <div class="contact-panel reveal reveal-delay-1">
           <p>Для бронирования и уточнения свободных дат свяжитесь удобным способом.</p>
           <div class="contact-actions" aria-label="Способы связи">
             <a class="button button-primary" href="tel:+999999999">Позвонить</a>
@@ -182,7 +187,7 @@
         </div>
       </section>
 
-      <section class="location-section" aria-labelledby="location-title">
+      <section class="location-section reveal" aria-labelledby="location-title">
         <div class="location-copy">
           <p class="eyebrow">Как нас найти</p>
           <h2 id="location-title">Набережная, 61 - рядом с морем</h2>
@@ -204,7 +209,7 @@
             </a>
           </div>
         </div>
-        <div class="map-card" aria-label="Схема расположения пансионата">
+        <div class="map-card reveal reveal-delay-1" aria-label="Схема расположения пансионата">
           <div class="map-grid"></div>
           <div class="map-road main-road"></div>
           <div class="map-road side-road"></div>
@@ -223,6 +228,11 @@
       <span>Мелекино, Набережная, 61</span>
     </footer>
 
+    <div class="floating-booking" aria-label="Быстрая связь для бронирования">
+      <a class="floating-call" href="tel:+999999999">Позвонить</a>
+      <a class="floating-whatsapp" href="https://wa.me/999999999" target="_blank" rel="noreferrer">WhatsApp</a>
+    </div>
+
     <div class="lightbox" hidden>
       <button class="lightbox-close" type="button" aria-label="Закрыть фото">×</button>
       <button class="lightbox-arrow prev" type="button" aria-label="Предыдущее фото">‹</button>
@@ -230,6 +240,6 @@
       <button class="lightbox-arrow next" type="button" aria-label="Следующее фото">›</button>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20260605-3"></script>
   </body>
 </html>
